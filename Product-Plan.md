@@ -1,4 +1,4 @@
-# 01. Product Plan
+# Product Plan
 
 ## Product Vision
 Menciptakan ekosistem sekolah tanpa birokrasi manual yang menghambat waktu belajar.
