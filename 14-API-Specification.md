@@ -17,7 +17,7 @@
   "data": [
     {
       "id": "req-123",
-      "studentName": "Budi",
+      "studentName": "Faiz",
       "type": "PULANG",
       "status": "PENDING",
       "createdAt": "2026-08-19T10:00:00Z"
