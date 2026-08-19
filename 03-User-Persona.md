@@ -3,11 +3,11 @@
 ## Primary Persona
 
 ### Name
-Budi (Siswa Aktif)
+Faiz Alvian (Siswa Aktif)
 
 ### Profile
 - Age: 16-18 Tahun
-- Occupation: Siswa SMA/SMK
+- Occupation: Siswa SMA PGRI 2 Subang
 - Location/context: Area Sekolah
 - Experience level: Digital native, terbiasa menggunakan smartphone.
 
@@ -27,4 +27,4 @@ Mengantre di loket TU, mengisi formulir kertas, dan mencari guru piket.
 2. Bukti digital bahwa pengajuan izin sudah disetujui.
 
 ### Quote
-> "Saya cuma mau izin sakit pulang ke rumah, tapi antrenya bikin tambah pusing."
+> "Respon dari TU nya lama membuat saya harus menunggu dan menyita waktu lebih untuk itu"
