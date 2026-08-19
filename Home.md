@@ -13,21 +13,21 @@ Menciptakan ekosistem birokrasi sekolah yang sepenuhnya digital, instan, dan tra
 - Last Updated: 2026-08-19
 
 ### Quick Navigation
-1. [Product Plan](01-Product-Plan)
-2. [Problem Statement](02-Problem-Statement)
-3. [User Persona](03-User-Persona)
-4. [User Journey](04-User-Journey)
-5. [Product Requirements Document](05-Product-Requirements-Document)
-6. [Product Specification](06-Product-Specification)
-7. [User Stories](07-User-Stories)
-8. [User Flow](08-User-Flow)
-9. [Feature Specification](09-Feature-Specification)
-10. [MVP Scope](10-MVP-Scope)
-11. [Design Guidelines](11-Design-Guidelines)
-12. [Technical Specification](12-Technical-Specification)
-13. [Data Model](13-Data-Model)
-14. [API Specification](14-API-Specification)
-15. [Release Plan](15-Release-Plan)
+1. [Product Plan](Product-Plan)
+2. [Problem Statement](Problem-Statement)
+3. [User Persona](User-Persona)
+4. [User Journey](User-Journey)
+5. [Product Requirements Document](Product-Requirements-Document)
+6. [Product Specification](Product-Specification)
+7. [User Stories](User-Stories)
+8. [User Flow](User-Flow)
+9. [Feature Specification](Feature-Specification)
+10. [MVP Scope](MVP-Scope)
+11. [Design Guidelines](Design-Guidelines)
+12. [Technical Specification](Technical-Specification)
+13. [Data Model](Data-Model)
+14. [API Specification](API-Specification)
+15. [Release Plan](Release-Plan)
 
 ### Team
 | Role | Name |
